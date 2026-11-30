@@ -7,6 +7,7 @@
 🧠 Practicing **Data Structures & Algorithms** on LeetCode
 
 📍 Kolhapur, Maharashtra, India
+
 ---
 
 ### 🛠️ Skills
