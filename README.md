@@ -1,10 +1,12 @@
 # Hi, I'm Yash Wagave 👋
 
 🎓 3rd-year **Bachelor of Computer Science** student at Vivekananda College, Kolhapur
-💻 Aspiring **Web Developer**, currently doing on-the-job training in web development
-🧠 Practicing **Data Structures & Algorithms** on LeetCode
-📍 Kolhapur, Maharashtra, India
 
+💻 Aspiring **Web Developer**, currently doing on-the-job training in web development
+
+🧠 Practicing **Data Structures & Algorithms** on LeetCode
+
+📍 Kolhapur, Maharashtra, India
 ---
 
 ### 🛠️ Skills
